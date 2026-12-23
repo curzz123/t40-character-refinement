@@ -1,0 +1,4 @@
+interface:
+  display_name: "T40 游戏角色精修"
+  short_description: "从 Tripo 粗模到 T40 母版，按参考精修角色并复核实机差异"
+  default_prompt: "用 $t40-character-refinement 对照当前参考和母版，定位角色问题，保护已确认部位并提供同机位复核。"
