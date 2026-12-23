@@ -1,5 +1,7 @@
 # 诊所医生的版本与证据
 
+> 仅限持有原项目的用户。公开示例见 [Nocturne](nocturne.md)，通用命令见[独立工作流](portable.md)。
+
 ## 选择依据
 
 医生在 `game59` 的美术基准是 `SourceArt/Characters/Player/ClinicDoctor/Doctor-T40/ClinicDoctor-T40-Thumbs.blend`。当前用户另有指定时优先按新要求。T40 没有把前期每个试验都选上，实际选项要在重开的文件中检查。不要根据最新修改时间、文件最大或截图最精细来选基准。
@@ -31,4 +33,4 @@
 
 ## 只读使用
 
-在当前项目执行 `python "$HOME/.codex/skills/t40-character-refinement/scripts/locate.py" --project . --stage T19`。默认 T40，可给父工作区、工程或工程内子目录。输出为路径及既有记录的结构检查，缺项返回非零。缺少旧版证据时先查现存源件和该版本真正负责的记录。当前任务不依赖的缺项无需阻塞。脚本不运行 Blender、不发起生成、不重建或写入项目。
+从 Skill 根目录执行 `python scripts/locate.py --project "工程目录" --stage T19`。默认 T40，可给父工作区、工程或工程内子目录。输出为路径及既有记录的结构检查，缺项返回非零。缺少旧版证据时先查现存源件和该版本真正负责的记录。当前任务不依赖的缺项无需阻塞。脚本不运行 Blender、不发起生成、不重建或写入项目。
